@@ -1,2 +1,2 @@
 # Walmart_Analysis
-Sales based on week, month, and year
+Sales by week, month, and year
