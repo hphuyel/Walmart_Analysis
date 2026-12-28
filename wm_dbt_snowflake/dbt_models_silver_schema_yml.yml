@@ -1,0 +1,54 @@
+version: 2
+
+models:
+
+  - name: walmart_date
+    description: "Walmart date dimension"
+
+    columns:
+      - name: date_id
+        description: "Surrogate date key"
+        tests:
+          - unique
+          - not_null
+
+      - name: store_date
+        tests:
+          - unique
+          - not_null
+
+  - name: walmart_store
+    description: "Walmart store and department dimension"
+
+    columns:
+      - name: store_id
+        tests:
+          - not_null
+
+      - name: dept_id
+        tests:
+          - not_null
+
+      - name: store_type
+        tests:
+          - not_null
+
+  - name: walmart_fact
+    description: "Walmart weekly sales fact table"
+
+    columns:
+      - name: store_id
+        tests:
+          - not_null
+
+      - name: dept_id
+        tests:
+          - not_null
+
+      - name: date_id
+        tests:
+          - not_null
+
+      - name: store_weekly_sales
+        tests:
+          - not_null

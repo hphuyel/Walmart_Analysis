@@ -1,0 +1,15 @@
+name: 'walmartmini_dbt'
+version: '1.0.0'
+config-version: 2
+
+profile: 'walmartmini_dbt'
+
+model-paths: ["models"]
+macro-paths: ["macros"]
+
+models:
+  walmartmini_dbt:
+    silver:
+      +database: WALMARTMINI
+      +schema: SILVER
+      +materialized: table

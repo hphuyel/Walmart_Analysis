@@ -1,0 +1,13 @@
+version: 2
+
+sources:
+  - name: walmart_raw
+    database: WALMARTMINI
+    schema: RAW
+
+    tables:
+      - name: stores
+
+      - name: department
+
+      - name: fact
